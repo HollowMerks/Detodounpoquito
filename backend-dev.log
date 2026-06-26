@@ -1,0 +1,69 @@
+[32minfo[39m:    redisUrl not found. A fake redis instance will be used.
+NOT SUPPORTED: option missingRefs. Pass empty schema with $id that should be ignored to ajv.addSchema.
+[33mwarn[39m:    Linting skipped: the `eslint` package is not installed in this project. Install the `eslint` package with your package manager to enable linting, or pass `--lint false` to silence this message.
+[32minfo[39m:    [Watcher] Using standard dev server (restart on file change)
+[32minfo[39m:    [Watcher] Watching filesystem to reload dev server on file change
+[32minfo[39m:    redisUrl not found. A fake redis instance will be used.
+- Creating server
+[32minfo[39m:    redisUrl not found. A fake redis instance will be used.
+[32minfo[39m:    Skipping instrumentation registration. No register function found.
+[32minfo[39m:    redisUrl not found. A fake redis instance will be used.
+[32minfo[39m:    No link to load from /home/jasser/Documentos/GITPROYECTOS/DetodounPoco/tienda-ropa/node_modules/@medusajs/draft-order/.medusa/server/src/links. skipped.
+[33mwarn[39m:    Local Event Bus installed. This is not recommended for production.
+[32minfo[39m:    Locking module: Using "in-memory" as default.
+[32minfo[39m:    No workflow to load from /home/jasser/Documentos/GITPROYECTOS/DetodounPoco/tienda-ropa/node_modules/@medusajs/draft-order/.medusa/server/src/workflows. skipped.
+[32minfo[39m:    No subscriber to load from /home/jasser/Documentos/GITPROYECTOS/DetodounPoco/tienda-ropa/node_modules/@medusajs/draft-order/.medusa/server/src/subscribers. skipped.
+[32minfo[39m:    No job to load from /home/jasser/Documentos/GITPROYECTOS/DetodounPoco/tienda-ropa/node_modules/@medusajs/medusa/dist/jobs. skipped.
+[32minfo[39m:    No job to load from /home/jasser/Documentos/GITPROYECTOS/DetodounPoco/tienda-ropa/node_modules/@medusajs/draft-order/.medusa/server/src/jobs. skipped.
+✔ Server is ready on port: 9000 – 1857ms
+[32minfo[39m:    Admin URL → http://localhost:9000/app
+[32mhttp[39m:    POST /auth/customer/google ← - (200) - 28.491 ms
+[32mhttp[39m:    POST /auth/customer/google ← - (200) - 2.455 ms
+[32mhttp[39m:    GET /store/customers/me?fields=%2Aorders ← - (401) - 9.591 ms
+[32mhttp[39m:    GET /store/locales ← - (404) - 8.285 ms
+[32mhttp[39m:    GET /store/orders?limit=10&offset=0&order=-created_at&fields=%2Aitems%2C%2Bitems.metadata%2C%2Aitems.variant%2C%2Aitems.product ← - (401) - 4.967 ms
+[32mhttp[39m:    GET /store/customers/me?fields=%2Aorders ← - (401) - 5.864 ms
+[32mhttp[39m:    GET /store/locales ← - (404) - 7.717 ms
+[32mhttp[39m:    GET /store/orders?limit=10&offset=0&order=-created_at&fields=%2Aitems%2C%2Bitems.metadata%2C%2Aitems.variant%2C%2Aitems.product ← - (401) - 5.008 ms
+[32mhttp[39m:    POST /auth/customer/google ← - (200) - 7.823 ms
+[32mhttp[39m:    POST /auth/customer/google ← - (200) - 1.666 ms
+[32mhttp[39m:    GET /app/login ← - (200) - 22.981 ms
+[32mhttp[39m:    GET /app/entry.jsx ← http://admin.detodounpoco.com/app/login (200) - 22.313 ms
+[32mhttp[39m:    GET /app/login ← - (200) - 77.327 ms
+[32mhttp[39m:    GET /app/index.css ← http://admin.detodounpoco.com/app/entry.jsx (200) - 2657.624 ms
+[32mhttp[39m:    GET /app/entry.jsx ← http://admin.detodounpoco.com/app/login (200) - 0.396 ms
+[32mhttp[39m:    GET /app/login ← - (200) - 5.425 ms
+[32mhttp[39m:    GET /app/index.css ← http://admin.detodounpoco.com/app/entry.jsx (200) - 0.719 ms
+[32mhttp[39m:    GET /app/entry.jsx ← http://admin.detodounpoco.com/app/login (200) - 0.326 ms
+[32mhttp[39m:    GET /app/index.css ← http://admin.detodounpoco.com/app/entry.jsx (200) - 0.509 ms
+[32mhttp[39m:    GET /admin/feature-flags ← http://admin.detodounpoco.com/app/login (304) - 1.557 ms
+[32mhttp[39m:    GET /cloud/auth ← http://admin.detodounpoco.com/app/login (304) - 0.818 ms
+[32mhttp[39m:    GET /app/login ← - (200) - 5.962 ms
+[32mhttp[39m:    GET /app/entry.jsx ← http://admin.detodounpoco.com/app/login (200) - 0.344 ms
+[32mhttp[39m:    GET /app/index.css ← http://admin.detodounpoco.com/app/entry.jsx (200) - 0.269 ms
+[32mhttp[39m:    GET /admin/feature-flags ← http://admin.detodounpoco.com/app/login (304) - 0.875 ms
+[32mhttp[39m:    GET /cloud/auth ← http://admin.detodounpoco.com/app/login (304) - 1.028 ms
+[32mhttp[39m:    GET /app/login ← - (200) - 3.972 ms
+[32mhttp[39m:    GET /app/entry.jsx ← http://admin.detodounpoco.com/app/login (200) - 0.298 ms
+[32mhttp[39m:    GET /app/index.css ← http://admin.detodounpoco.com/app/entry.jsx (200) - 0.454 ms
+[32mhttp[39m:    GET /admin/feature-flags ← http://admin.detodounpoco.com/app/login (304) - 1.069 ms
+[32mhttp[39m:    GET /cloud/auth ← http://admin.detodounpoco.com/app/login (304) - 0.894 ms
+[32mhttp[39m:    GET /store/customers/me?fields=%2Aorders ← - (401) - 7.101 ms
+[32mhttp[39m:    GET /store/locales ← - (404) - 7.421 ms
+[32mhttp[39m:    GET /store/orders?limit=10&offset=0&order=-created_at&fields=%2Aitems%2C%2Bitems.metadata%2C%2Aitems.variant%2C%2Aitems.product ← - (401) - 6.460 ms
+[32mhttp[39m:    GET /store/customers/me?fields=%2Aorders ← - (401) - 4.931 ms
+[32mhttp[39m:    GET /store/orders?limit=10&offset=0&order=-created_at&fields=%2Aitems%2C%2Bitems.metadata%2C%2Aitems.variant%2C%2Aitems.product ← - (401) - 10.710 ms
+[32mhttp[39m:    GET /store/locales ← - (404) - 17.535 ms
+[32mhttp[39m:    GET /store/regions ← - (200) - 39.175 ms
+[32mhttp[39m:    GET /store/collections?fields=%2Aproducts&limit=100&offset=0 ← - (200) - 29.918 ms
+[32mhttp[39m:    GET /store/product-categories?fields=%2Acategory_children%2C%20%2Aproducts%2C%20%2Aparent_category%2C%20%2Aparent_category.parent_category&limit=100 ← - (200) - 33.334 ms
+[32mhttp[39m:    POST /auth/customer/google ← - (200) - 1.498 ms
+[32mhttp[39m:    GET /auth/customer/google/callback?state=fb092e38a633606d0a30f4ff38126839076d90291bef9f4634e4d4900579428f&iss=https%3A%2F%2Faccounts.google.com&code=4%2F0AdkVLPzqTg9MQ0QJTpoY8aRehW82B-BrlEIUa7tA1JLkrmoGN1UPJNYYXwjdBCgYvDC6Nw&scope=email%20profile%20https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile%20https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email%20openid&authuser=0&prompt=consent ← - (200) - 813.183 ms
+[32mhttp[39m:    GET /store/customers/me ← - (401) - 5.868 ms
+[32minfo[39m:    Email is required to create a customer
+[32mhttp[39m:    POST /store/customers ← - (400) - 32.617 ms
+[32mhttp[39m:    GET /store/customers/me?fields=%2Aorders ← - (401) - 4.292 ms
+[32mhttp[39m:    GET /store/locales ← - (404) - 3.717 ms
+[32mhttp[39m:    GET /store/orders?limit=10&offset=0&order=-created_at&fields=%2Aitems%2C%2Bitems.metadata%2C%2Aitems.variant%2C%2Aitems.product ← - (401) - 4.781 ms
+[32mhttp[39m:    GET /store/customers/me?fields=%2Aorders ← - (401) - 5.954 ms
+[32mhttp[39m:    GET /store/orders?limit=10&offset=0&order=-created_at&fields=%2Aitems%2C%2Bitems.metadata%2C%2Aitems.variant%2C%2Aitems.product ← - (401) - 5.499 ms

@@ -1,0 +1,25 @@
+🚀 Starting project setup, this may take a few minutes.
+✔ Created project directory
+- Setting up project...
+
+┌─────────────────────────────── 💡 Medusa Tips ───────────────────────────────┐│                                                                              ││     Modules are reusable packages of functionalities related to a single     ││                       commerce domain or integration.                        ││                                                                              │└──────────────────────────────────────────────────────────────────────────────┘
+
+✔ Next.js Starter Storefront is set up in the tienda-ropa/apps/storefront directory.
+- Setting up Next.js Starter Storefront...
+
+┌─────────────────────────────── 💡 Medusa Tips ───────────────────────────────┐│                                                                              ││     Data models represent tables in the database. They are created using     ││                    Medusa's Data Modeling Language (DML).                    ││                                                                              │└──────────────────────────────────────────────────────────────────────────────┘
+
+✔ Installed Dependencies
+- Installing dependencies...
+
+┌─────────────────────────────── 💡 Medusa Tips ───────────────────────────────┐│                                                                              ││    Medusa's store API routes are prefixed by /store. The admin API routes    ││                           are prefixed by /admin.                            ││                                                                              │└──────────────────────────────────────────────────────────────────────────────┘
+
+✔ Finished Preparation
+- Installing dependencies...
+
+┌─────────────────────────────── 💡 Medusa Tips ───────────────────────────────┐│                                                                              ││    Medusa's store API routes are prefixed by /store. The admin API routes    ││                           are prefixed by /admin.                            ││                                                                              │└──────────────────────────────────────────────────────────────────────────────┘
+
+✔ Project Prepared
+
+┌──────────────────────────────────────────────────────────────────────────────┐│                                                                              ││    Change to the `tienda-ropa` directory to explore your Medusa project.     ││                                                                              ││       Start your Medusa application again with the following command:        ││                                                                              ││                                 npm run dev                                  ││                                                                              ││             The Next.js Starter Storefront is available in the               ││    `tienda-ropa/apps/storefront` directory. Change to that directory and     ││                    start it with the following command:                      ││                                                                              ││                                 npm run dev                                  ││                                                                              ││    Check out the Medusa documentation https://docs.medusajs.com/ to start    ││                              your development:                               ││                                                                              ││    Star us on GitHub https://github.com/medusajs/medusa/stargazers if you    ││                          like what we're building.                           ││                                                                              │└──────────────────────────────────────────────────────────────────────────────┘
+

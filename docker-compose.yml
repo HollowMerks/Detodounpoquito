@@ -1,0 +1,31 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: tienda-ropa-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: medusa
+      POSTGRES_PASSWORD: medusa
+      POSTGRES_DB: medusa
+    ports:
+      # 5433 en el host para no chocar con el PostgreSQL del sistema (5432)
+      - "5433:5432"
+    volumes:
+      - tienda_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U medusa -d medusa"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  # Redis es opcional en desarrollo (Medusa v2 usa módulos en memoria por
+  # defecto). Recomendado para producción: descomenta y configúralo en medusa-config.
+  # redis:
+  #   image: redis:7
+  #   container_name: tienda-ropa-redis
+  #   restart: unless-stopped
+  #   ports:
+  #     - "6379:6379"
+
+volumes:
+  tienda_pgdata:
